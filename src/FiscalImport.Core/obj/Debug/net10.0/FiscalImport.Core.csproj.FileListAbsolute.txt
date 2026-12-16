@@ -1,0 +1,12 @@
+D:\! работы\vs\rabota\src\FiscalImport.Core\bin\Debug\net10.0\FiscalImport.Core.deps.json
+D:\! работы\vs\rabota\src\FiscalImport.Core\bin\Debug\net10.0\FiscalImport.Core.dll
+D:\! работы\vs\rabota\src\FiscalImport.Core\bin\Debug\net10.0\FiscalImport.Core.pdb
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.csproj.AssemblyReference.cache
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.AssemblyInfoInputs.cache
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.AssemblyInfo.cs
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.csproj.CoreCompileInputs.cache
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.dll
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\refint\FiscalImport.Core.dll
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\FiscalImport.Core.pdb
+D:\! работы\vs\rabota\src\FiscalImport.Core\obj\Debug\net10.0\ref\FiscalImport.Core.dll
